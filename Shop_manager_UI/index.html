@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Product Management</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Product List</h1>
+
+    <button id="addBtn">➕ Thêm sản phẩm</button>
+
+    <!-- LIST -->
+    <ul id="product-list"></ul>
+
+    <!-- FORM (ẨN BAN ĐẦU) -->
+    <div id="form-box" class="hidden">
+        <h2 id="form-title">Add Product</h2>
+
+        <form id="product-form">
+            <input type="hidden" id="product-id">
+
+            <label>Name</label>
+            <input type="text" id="name" required>
+
+            <label>Description</label>
+            <textarea id="description"></textarea>
+
+            <label>Price</label>
+            <input type="number" id="price" required>
+
+            <div class="form-actions">
+                <button type="submit">Save</button>
+                <button type="button" id="cancelBtn">Cancel</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<script src="./script.js"></script>
+</body>
+</html>
